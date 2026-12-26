@@ -36,5 +36,6 @@ Ana yayıncı hesabı (pub-7983529419004158).
 | Ödüllü geçiş | ca-app-pub-7983529419004158/7517451683 |
 
 ## Sürüm geçmişi
+- v0.03 (2026-12-26): tarayıcıda (raw.githack) ana ekranda kalma düzeltildi: test sunucusu görselleri başka kökenden verdiği için tuval kirleniyor, sahne açılmıyordu; sprite sayfaları artık CORS ile (`crossOrigin`) yükleniyor.
 - v0.02: AdMob gerçek kimlikleri (ana hesap), 5. ve 8. bölüme ıspanak kutusu, 1. bölümde korsan üst kata alındı, korsanlar başta daha geç ve biraz daha yavaş.
 - v0.01: ilk sürüm. Oyun mantığı Node'da sahte Phaser ve botla denendi (10 bölüm korsansız bitirildi, korsanlı 8'i bot tarafından bitirildi); tarayıcıda oynanarak denenmedi.
