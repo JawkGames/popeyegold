@@ -30,6 +30,11 @@
 Ana yayıncı hesabı (pub-7983529419004158).
 | Birim | Kimlik |
 |---|---|
+| Uygulama | ca-app-pub-7983529419004158~8199977960 |
+| Geçiş | ca-app-pub-7983529419004158/9293888589 |
+| Ödüllü | ca-app-pub-7983529419004158/2947651288 |
+| Ödüllü geçiş | ca-app-pub-7983529419004158/7517451683 |
 
 ## Sürüm geçmişi
+- v0.02: AdMob gerçek kimlikleri (ana hesap), 5. ve 8. bölüme ıspanak kutusu, 1. bölümde korsan üst kata alındı, korsanlar başta daha geç ve biraz daha yavaş.
 - v0.01: ilk sürüm. Oyun mantığı Node'da sahte Phaser ve botla denendi (10 bölüm korsansız bitirildi, korsanlı 8'i bot tarafından bitirildi); tarayıcıda oynanarak denenmedi.
